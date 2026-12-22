@@ -8,25 +8,22 @@ description: "Experience, education and awards."
 ## Experience
 
 **Senior Engineer, Machine Learning** · WS Audiology · Sep 2026–present
-: On-device deep learning for speech enhancement in hearing aids.
+: Speech enhancement for hearing aids.
 
 **Senior DSP engineer** · Oticon · Mar 2025–Aug 2026
-: Single-channel speech denoising and separation models; real-time streaming pipelines for on-device inference; optimising models for memory, latency and power on embedded hardware.
+: Speech enhancement for hearing aids.
 
 **Machine learning developer** · Trackman · Sep 2024–Feb 2025
-: DSP in C++ and Python for radar sports tracking; multipath tracking of projectiles with state-space models; quantising and optimising deep-learning models for embedded devices.
+: Radar signal processing for sports tracking.
 
 **Postdoctoral researcher** · IT University of Copenhagen · May 2024–Sep 2024
-: End-to-end binaural rendering of ambisonics for XR; direction-of-arrival estimation with multiple microphone arrays; C# and C++ for XR headsets.
+: Spatial audio for XR headsets.
 
 **PhD researcher** · Technical University of Denmark (DTU) · Dec 2020–Apr 2024
-: Neural generative and physics-informed models for sound field reconstruction; graph neural networks for sound source localisation; room impulse response measurements with a robot-arm microphone array.
+: Machine learning for sound field reconstruction.
 
 **Visiting researcher** · Politecnico di Milano · Aug 2023–Dec 2023
-: Data-driven methods for microphone array processing.
-
-**Student worker, audio research** · GN Audio · Sep 2019–Aug 2020
-: Sensor array processing, higher-order ambisonics and beamforming; moving deep-learning models between TensorFlow, PyTorch and ONNX.
+: Microphone array processing.
 
 ## Education
 
