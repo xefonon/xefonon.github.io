@@ -1,0 +1,38 @@
+/*-- scss:defaults --*/
+// Catppuccin mocha (https://catppuccin.com/palette)
+$ctp-base: #1e1e2e; $ctp-mantle: #181825; $ctp-crust: #11111b;
+$ctp-text: #cdd6f4; $ctp-subtext0: #a6adc8; $ctp-surface0: #313244; $ctp-surface1: #45475a; $ctp-overlay0: #6c7086;
+$ctp-mauve: #cba6f7; $ctp-blue: #89b4fa; $ctp-lavender: #b4befe; $ctp-peach: #fab387;
+$ctp-yellow: #f9e2af; $ctp-green: #a6e3a1; $ctp-red: #f38ba8; $ctp-muted: #a6adc8; // subtext1 in Latte, subtext0 in Mocha: keeps secondary text at >= 4.5:1
+$ctp-pink: #f5c2e7;
+
+$body-bg: $ctp-base;
+$body-color: $ctp-text;
+$primary: $ctp-mauve;
+$secondary: $ctp-surface1;
+$success: $ctp-green; $info: $ctp-blue; $warning: $ctp-yellow; $danger: $ctp-red;
+$link-color: $ctp-mauve;
+$link-hover-color: $ctp-blue;
+$text-muted: $ctp-muted;
+$border-color: $ctp-surface0;
+$headings-color: $ctp-text;
+
+$navbar-bg: $ctp-mantle;
+$navbar-fg: $ctp-muted;
+$navbar-hl: $ctp-mauve;
+$footer-bg: $ctp-mantle;
+$footer-fg: $ctp-muted;
+$card-bg: $ctp-mantle;
+$card-border-color: $ctp-surface0;
+$input-bg: $ctp-mantle;
+$code-color: $ctp-pink;
+$code-bg: $ctp-mantle;
+
+/*-- scss:rules --*/
+:root {
+  --ctp-base: #{$ctp-base}; --ctp-mantle: #{$ctp-mantle}; --ctp-crust: #{$ctp-crust};
+  --ctp-text: #{$ctp-text}; --ctp-subtext0: #{$ctp-subtext0}; --ctp-muted: #{$ctp-muted};
+  --ctp-surface0: #{$ctp-surface0}; --ctp-surface1: #{$ctp-surface1}; --ctp-overlay0: #{$ctp-overlay0};
+  --ctp-mauve: #{$ctp-mauve}; --ctp-blue: #{$ctp-blue}; --ctp-lavender: #{$ctp-lavender};
+  --ctp-peach: #{$ctp-peach}; --ctp-yellow: #{$ctp-yellow}; --ctp-green: #{$ctp-green}; --ctp-pink: #{$ctp-pink};
+}
