@@ -26,11 +26,10 @@ about:
       href: https://orcid.org/0000-0001-6810-2028
 ---
 
-I build machine-learning models that help people hear speech in noise, and make them small and fast enough to run inside a hearing aid.
+I'm a machine learning engineer working on audio. I work on speech enhancement for hearing aids at WS Audiology, and before that at Oticon.
 
-Before that, I did a PhD at the Technical University of Denmark (DTU) on how to map the sound in a room from a handful of microphone measurements. I used neural networks that also respect the physics of sound waves. That work won the European Acoustics Association's award for young researchers at Forum Acusticum 2023.
-After the PhD I worked on 3D audio for virtual and mixed reality headsets at the IT University of Copenhagen, and on radar tracking for sports at Trackman.
+I did my PhD at the Technical University of Denmark (DTU), on reconstructing the sound field in a room from a small number of microphone measurements. After that I worked on spatial audio at the IT University of Copenhagen and on radar signal processing at Trackman.
 
-Outside work I play guitar and oud, write music, and build guitar pedals and synthesisers with friends.
+Outside work I play guitar and oud and build guitar pedals and synthesisers with friends.
 
 [Publications](publications.qmd) · [Projects](projects.qmd) · [Music](music.qmd) · [CV](cv.qmd)

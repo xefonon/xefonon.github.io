@@ -8,9 +8,6 @@
 - title: SoundFieldGAN
   description: "Compressive sensing of sound fields with GANs trained on random wave fields."
   path: https://github.com/xefonon/SoundFieldGAN
-- title: FNO acoustic wave propagation
-  description: "A Fourier neural operator for frequency-domain acoustic wave propagation."
-  path: https://github.com/xefonon/FNO_acoustic_wave_propogation
 - title: py-emagls
   description: "Python port of the eMagLS binaural rendering method (Deppisch et al.)."
   path: https://github.com/xefonon/py-emagls

@@ -7,7 +7,13 @@ I play guitar and oud. I trained in classical, modern and jazz guitar and in tra
 
 ## Circassian
 
-<iframe class="music-embed" src="https://open.spotify.com/embed/artist/6plhkDfyB7T7XCVUTLw6x3" title="Circassian on Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+### Hantse Guashe (full album)
+
+{{< video https://www.youtube.com/watch?v=THJNfWYwbd4 title="Circassian – Hantse Guashe (full album)" >}}
+
+### Quadrivium (full EP)
+
+{{< video https://www.youtube.com/watch?v=9619aBppneU title="Circassian – Quadrivium (full EP)" >}}
 
 ## Melt Mountain
 
