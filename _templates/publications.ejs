@@ -9,7 +9,7 @@
     <br><span class="pub-links">
       <% if (item.doi) { %><a href="https://doi.org/<%= item.doi %>">DOI</a><% } %>
       <% if (item.arxiv) { %><a href="https://arxiv.org/abs/<%= item.arxiv %>">arXiv</a><% } %>
-      <% if (item.pdf) { %><a href="<%= item.pdf %>">PDF</a><% } %>
+      <% if (item.pdf) { %><a href="<%= item.pdf %>"><%= item.type === 'thesis' ? 'DTU Orbit' : 'PDF' %></a><% } %>
       <% if (item.code) { %><a href="<%= item.code %>">Code</a><% } %>
     </span>
   </li>

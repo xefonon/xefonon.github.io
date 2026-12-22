@@ -20,6 +20,12 @@ listing:
     include:
       type: preprint
     sort: false
+  - id: thesis
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    include:
+      type: thesis
+    sort: false
 ---
 
 The full, up-to-date list is on [Google Scholar](https://scholar.google.com/citations?hl=en&user=nxon5qUAAAAJ).
@@ -37,4 +43,9 @@ The full, up-to-date list is on [Google Scholar](https://scholar.google.com/cita
 ## Preprints
 
 ::: {#preprint}
+:::
+
+## PhD thesis
+
+::: {#thesis}
 :::

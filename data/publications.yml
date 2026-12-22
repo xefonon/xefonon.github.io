@@ -1,5 +1,5 @@
-# One entry per paper. Fields: title, authors, venue, year, type (journal | conference | preprint),
-# and optionally doi, arxiv, pdf, code (repo URL), award. DOIs checked against Crossref, Dec 2026.
+# One entry per paper. Fields: title, authors, venue, year, type (journal | conference | preprint | thesis),
+# and optionally doi, arxiv, pdf, code (repo URL), award. type can also be: thesis. DOIs checked against Crossref, Dec 2026.
 - title: "Room impulse response reconstruction with physics-informed deep learning"
   authors: "Karakonstantis X., Caviedes-Nozal D., Richard A. & Fernandez-Grande E."
   venue: "The Journal of the Acoustical Society of America"
@@ -27,9 +27,21 @@
   type: journal
   doi: 10.1121/10.0016896
   code: https://github.com/xefonon/BandwidthExtensionRIRs
+- title: "Open educational resources for acoustics and audio signal processing using Jupyter notebooks and pyfar"
+  authors: "Brinkmann F., Berzborn M., Heimes A., Hoyer A., Karakonstantis X., et al."
+  venue: "Forum Acusticum / EuroNoise 2025"
+  year: 2025
+  type: conference
+  doi: 10.61782/fa.2025.0658
+- title: "Should you trust your voice assistant? It's complicated, but no"
+  authors: "Stamatiou F. & Karakonstantis X."
+  venue: "14th Scandinavian Conference on Artificial Intelligence (SCAI 2024)"
+  year: 2024
+  type: conference
+  doi: 10.3384/ecp208015
 - title: "Bayesian framework for room impulse response reconstruction using explicit frequency regularisation"
   authors: "Figueroa-Duran A., Karakonstantis X. & Fernandez-Grande E."
-  venue: "AES Europe 2024"
+  venue: "156th AES Convention (AES Europe 2024)"
   year: 2024
   type: conference
 - title: "Room impulse response reconstruction using physics-constrained neural networks"
@@ -40,7 +52,7 @@
   doi: 10.61782/fa.2023.0804
   award: "Best Paper and Presentation Award for Young Researchers (European Acoustics Association)"
 - title: "Localising acoustic sources with a spherical graph neural network"
-  authors: "Karakonstantis X. & Fernandez-Grande E."
+  authors: "Karakonstantis X., Fernandez-Grande E. & Hahmann M."
   venue: "24th International Congress on Acoustics"
   year: 2022
   type: conference
@@ -62,3 +74,9 @@
   year: 2024
   type: preprint
   arxiv: "2404.06928"
+- title: "Data-driven methods for large-scale sound field acquisition and analysis"
+  authors: "Karakonstantis X."
+  venue: "PhD thesis, Technical University of Denmark"
+  year: 2024
+  type: thesis
+  pdf: https://orbit.dtu.dk/en/publications/data-driven-methods-for-large-scale-sound-field-acquisition-and-a

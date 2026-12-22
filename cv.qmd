@@ -30,7 +30,7 @@ description: "Experience, education and awards."
 
 ## Education
 
-- **PhD**, Data-Driven Acoustic Holography, Technical University of Denmark, 2024
+- **PhD**, Technical University of Denmark, 2024. Thesis: [*Data-driven methods for large-scale sound field acquisition and analysis*](https://orbit.dtu.dk/en/publications/data-driven-methods-for-large-scale-sound-field-acquisition-and-a)
 - **MSc**, Engineering Acoustics, Technical University of Denmark, 2020
 - **MEng**, Electrical and Computer Engineering, National Technical University of Athens, 2018
 
@@ -43,10 +43,21 @@ description: "Experience, education and awards."
 
 ## Teaching and service
 
+- Lecturer, *Machine Learning for Acoustics*, PhD school, Autumn School Series in Acoustics (ASSA), TU Eindhoven, 2025 ([materials](https://github.com/xefonon/ASSA-Generative-Models))
 - Teaching assistant and lecturer, *Advanced Acoustics* and *Acoustic Signal Processing*, DTU, 2019–2024
-- Supervised MSc projects on spatial audio rendering, noise control and sound source localisation
+- Supervised six MSc projects: spatial audio rendering, HRTF upsampling, perceptual sound field reconstruction, car cabin noise control, and deep learning for source localisation
 - Co-chair, session "Data-driven room acoustics", International Congress on Acoustics 2025 (New Orleans)
 - Reviewer for JASA, EURASIP JASM, IEEE/ACM TASLP, ICASSP and Engineering Applications of Artificial Intelligence
+
+## Talks
+
+- *Experimental reconstruction of sound fields over large spatial domains*, Acoustics 2023, Sydney, Dec 2023
+- *Advancing sound field analysis with physics-informed neural networks*, Acoustics 2023, Sydney, Dec 2023
+- *Room impulse response reconstruction using physics-constrained neural networks*, Forum Acusticum 2023, Turin, Sep 2023
+- *Localising acoustic sources with a spherical graph neural network*, 24th International Congress on Acoustics, Gyeongju, Oct 2022
+- *Invertible neural networks for reconstructing acoustic fields*, 182nd Meeting of the Acoustical Society of America, Denver, May 2022
+- *Sound field reconstruction in rooms with deep generative models*, INTER-NOISE 2021, Washington DC, Aug 2021
+- *Time-lapse video sonification: watching and listening to events unfolding*, 15th Sound and Music Computing Conference (SMC 2018), Limassol
 
 ## Languages
 
