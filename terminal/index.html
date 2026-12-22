@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xenofon — terminal</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg:#1c1c1c; --fg:#ebdbb2; --yellow:#d79921; --green:#98971a; --gray:#a89984; --blue:#83a598; --red:#cc241d; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--fg);
+    font: 15px/1.35 ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+  #term { box-sizing:border-box; height:100%; overflow-y:auto; padding:1rem 1.25rem;
+    border:2px solid var(--yellow); border-radius:4px; }
+  pre { margin:0 0 .6rem; white-space:pre-wrap; word-break:break-word; font:inherit; }
+  a { color:var(--blue); }
+  .ps1 .u { color:var(--yellow); } .ps1 .at, .ps1 .tail { color:var(--gray); } .ps1 .h { color:var(--green); }
+  .line { display:flex; gap:.5ch; }
+  #cmd { flex:1; background:transparent; border:0; outline:0; color:var(--fg); font:inherit; padding:0; caret-color:var(--yellow); }
+  .err { color:var(--red); }
+  .art { color:var(--yellow); }
+  @media (max-width: 700px) { body { font-size:12px; } .art { display:none; } }
+</style>
+</head>
+<body>
+<div id="term" aria-live="polite">
+  <div id="out"></div>
+  <div class="line">
+    <span class="ps1"><span class="u">you</span><span class="at">@</span><span class="h">xenofon</span><span class="tail">:$ ~</span></span>
+    <input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Command" autofocus>
+  </div>
+</div>
+<script>
+(() => {
+  const SITE = '../';
+  const LINKS = {
+    email: 'mailto:xkarak@gmail.com',
+    github: 'https://github.com/xefonon',
+    linkedin: 'https://www.linkedin.com/in/xenofon-karakonstantis/',
+    scholar: 'https://scholar.google.com/citations?hl=en&user=nxon5qUAAAAJ',
+    orcid: 'https://orcid.org/0000-0001-6810-2028',
+  };
+  const a = (href, text) => `<a href="${href}" target="_blank" rel="noopener noreferrer">${text}</a>`;
+  const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+  const go = (path, label) => { window.location.href = SITE + path; return `Opening ${label}...`; };
+  const open = (key) => { window.open(LINKS[key], '_blank', 'noopener'); return `Opening ${key}...`; };
+
+  const ART = `   ^^^  ^^^  ^^^^ ^^^^  ^^^^^   ^^^^^^    ^^^^^^^^^^^^^^^^    ^^^^^^   ^^^^^  ^^^^ ^^^^  ^^^  ^^^
+  ^^^^ ^^^  ^^^^ ^^^^  ^^^^^  ^^^^^    ^^^^^^^^^^^^^^^^^^^^^^    ^^^^^  ^^^^^  ^^^^ ^^^^  ^^^ ^^^^
+  ^^^ ^^^^ ^^^^ ^^^^  ^^^^  ^^^^^   ^^^^^^^^^^        ^^^^^^^^^^   ^^^^^  ^^^^  ^^^^ ^^^^ ^^^^ ^^^
+ ^^^  ^^^  ^^^  ^^^  ^^^^  ^^^^^  ^^^^^^^                  ^^^^^^^  ^^^^^  ^^^^  ^^^  ^^^  ^^^  ^^^
+^^^  ^^^  ^^^  ^^^  ^^^^  ^^^^  ^^^^^^    ^^^^^^^^^^^^^^^^    ^^^^^^  ^^^^  ^^^^  ^^^  ^^^  ^^^  ^^^
+^^^ ^^^  ^^^  ^^^  ^^^^  ^^^^  ^^^^^   ^^^^^^^^^^^^^^^^^^^^^^   ^^^^^  ^^^^  ^^^^  ^^^  ^^^  ^^^ ^^^
+^^  ^^^ ^^^^ ^^^  ^^^^ ^^^^  ^^^^^   ^^^^^^^^^        ^^^^^^^^^   ^^^^^  ^^^^ ^^^^  ^^^ ^^^^ ^^^  ^^
+^^ ^^^  ^^^ ^^^^ ^^^^ ^^^^  ^^^^^  ^^^^^^  ╦ ╦┌─┐┬  ┬  ┌─┐ ^^^^^^  ^^^^^  ^^^^ ^^^^ ^^^^ ^^^  ^^^ ^^
+^  ^^^ ^^^  ^^^ ^^^^  ^^^  ^^^^  ^^^^^^    ╠═╣├┤ │  │  │ │   ^^^^^^  ^^^^  ^^^  ^^^^ ^^^  ^^^ ^^^  ^
+^ ^^^  ^^^ ^^^  ^^^  ^^^  ^^^^  ^^^^^      ╩ ╩└─┘┴─┘┴─┘└─┘     ^^^^^  ^^^^  ^^^  ^^^  ^^^ ^^^  ^^^ ^
+                                           ┬ ┬┌─┐┬─┐┬  ┌┬┐
+                                           ││││ │├┬┘│   ││
+                                           └┴┘└─┘┴└─┴─┘─┴┘`;
+
+  const banner = () => `<span class="art">${ART}</span>
+
+Hi, I'm <b>Xenofon Karakonstantis</b>.
+I build machine-learning models for speech enhancement that run on hearing aids.
+PhD in data-driven acoustic holography from DTU.
+
+This is the terminal version of ${a(SITE, 'my website')}. Type 'help' to see the commands.`;
+
+  const commands = {
+    help: () => `Commands:
+  ${Object.keys(commands).sort().join('  ')}
+
+[tab] completes, [↑]/[↓] walk history, [ctrl+l] or 'clear' clears.
+'exit' goes back to the normal site.`,
+    banner,
+    about: () => `Xenofon Karakonstantis: ML & DSP engineer.
+On-device deep learning for speech enhancement in hearing aids.
+PhD at DTU on sound field reconstruction with neural networks.
+Guitar, oud, and DIY audio gadgets outside work.`,
+    summary: () => `ABOUT    Xenofon Karakonstantis
+CV       ${a(SITE + 'cv.html', 'cv')}
+EMAIL    ${a(LINKS.email, 'xkarak@gmail.com')}
+GITHUB   ${a(LINKS.github, 'github.com/xefonon')}
+LINKEDIN ${a(LINKS.linkedin, 'linkedin.com/in/xenofon-karakonstantis')}
+SCHOLAR  ${a(LINKS.scholar, 'Google Scholar')}
+ORCID    ${a(LINKS.orcid, 'orcid.org/0000-0001-6810-2028')}
+MUSIC    ${a(SITE + 'music.html', 'Circassian, Melt Mountain')}`,
+    publications: () => go('publications.html', 'publications'),
+    projects: () => go('projects.html', 'projects'),
+    cv: () => go('cv.html', 'CV'),
+    resume: () => go('cv.html', 'CV'),
+    music: () => go('music.html', 'music'),
+    exit: () => go('', 'the normal site'),
+    email: () => { window.location.href = LINKS.email; return 'Opening mail client...'; },
+    github: () => open('github'),
+    linkedin: () => open('linkedin'),
+    scholar: () => open('scholar'),
+    orcid: () => open('orcid'),
+    echo: (args) => esc(args.join(' ')),
+    whoami: () => 'you',
+    date: () => new Date().toString(),
+    ls: () => 'about  cv  music  projects  publications  summary',
+    cd: () => 'Nope. Use a real terminal for that.',
+    vi: () => "woah, you still use 'vi'? just try 'vim'.",
+    vim: () => "'vim' is so outdated. how about 'nvim'?",
+    nvim: () => "'nvim'? too fancy. why not 'emacs'?",
+    emacs: () => 'you know what? just use vscode.',
+    sudo: () => { window.open('https://www.youtube.com/watch?v=ItZloH0XLHc', '_blank', 'noopener'); return 'Sure, sudo make me a sandwich.'; },
+  };
+
+  const term = document.getElementById('term');
+  const out = document.getElementById('out');
+  const input = document.getElementById('cmd');
+  const history = [];
+  let back = 0;
+
+  const ps1 = document.querySelector('.ps1').outerHTML;
+  const print = (cmdText, html) => {
+    const block = document.createElement('div');
+    if (cmdText !== null) block.innerHTML = `<div class="line">${ps1}<span>${esc(cmdText)}</span></div>`;
+    if (html) { const pre = document.createElement('pre'); pre.innerHTML = html; block.appendChild(pre); }
+    out.appendChild(block);
+    term.scrollTop = term.scrollHeight;
+  };
+
+  const run = (raw) => {
+    const text = raw.trim();
+    if (text) { history.push(text); }
+    back = 0;
+    const [name, ...args] = text.split(/\s+/);
+    const cmd = (name || '').toLowerCase();
+    if (cmd === 'clear') { out.innerHTML = ''; return; }
+    if (!cmd) { print(raw, ''); return; }
+    if (!(cmd in commands)) {
+      print(raw, `<span class="err">command not found: ${esc(name)}</span>. Try 'help'.`);
+      return;
+    }
+    print(raw, commands[cmd](args));
+  };
+
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { e.preventDefault(); run(input.value); input.value = ''; }
+    else if (e.key === 'Tab') {
+      e.preventDefault();
+      const hits = Object.keys(commands).filter((c) => c.startsWith(input.value.toLowerCase()));
+      if (hits.length === 1) input.value = hits[0];
+      else if (hits.length > 1) print(input.value, hits.join('  '));
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      if (back < history.length) { back += 1; input.value = history[history.length - back]; }
+    } else if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      if (back > 1) { back -= 1; input.value = history[history.length - back]; }
+      else { back = 0; input.value = ''; }
+    } else if (e.key === 'l' && e.ctrlKey) { e.preventDefault(); out.innerHTML = ''; }
+    else if (e.key === 'c' && e.ctrlKey) { e.preventDefault(); print(input.value + '^C', ''); input.value = ''; }
+  });
+  term.addEventListener('click', () => { if (!window.getSelection().toString()) input.focus(); });
+
+  print(null, banner());
+})();
+</script>
+</body>
+</html>

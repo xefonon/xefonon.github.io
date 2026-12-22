@@ -1,0 +1,22 @@
+# Add `image: images/<file>.png` to an entry to give its card a figure.
+- title: RIRPINN
+  description: "Room impulse response reconstruction with physics-informed neural networks."
+  path: https://github.com/xefonon/RIRPINN
+- title: BandwidthExtensionRIRs
+  description: "Deep generative models that restore the bandwidth of undersampled room impulse responses."
+  path: https://github.com/xefonon/BandwidthExtensionRIRs
+- title: SoundFieldGAN
+  description: "Compressive sensing of sound fields with GANs trained on random wave fields."
+  path: https://github.com/xefonon/SoundFieldGAN
+- title: FNO acoustic wave propagation
+  description: "A Fourier neural operator for frequency-domain acoustic wave propagation."
+  path: https://github.com/xefonon/FNO_acoustic_wave_propogation
+- title: py-emagls
+  description: "Python port of the eMagLS binaural rendering method (Deppisch et al.)."
+  path: https://github.com/xefonon/py-emagls
+- title: ASSA generative models lesson
+  description: "Slides and code from my lesson on generative models at the ASSA 2025 machine-learning-in-acoustics school."
+  path: https://github.com/xefonon/ASSA-Generative-Models
+- title: mpl-3D-streamslice
+  description: "3D streamslice plots of vector fields in matplotlib, like MATLAB's streamslice."
+  path: https://github.com/xefonon/mpl-3D-streamslice

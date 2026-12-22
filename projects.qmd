@@ -1,0 +1,12 @@
+---
+title: "Projects"
+description: "Open-source code from my research."
+listing:
+  contents: data/projects.yml
+  type: grid
+  grid-columns: 2
+  fields: [image, title, description]
+  sort: false
+---
+
+More on [GitHub](https://github.com/xefonon?tab=repositories).

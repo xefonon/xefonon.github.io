@@ -1,0 +1,40 @@
+---
+title: "Publications"
+description: "Papers on sound field reconstruction, room acoustics and machine learning for audio."
+listing:
+  - id: journal
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    include:
+      type: journal
+    sort: false
+  - id: conference
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    include:
+      type: conference
+    sort: false
+  - id: preprint
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    include:
+      type: preprint
+    sort: false
+---
+
+The full, up-to-date list is on [Google Scholar](https://scholar.google.com/citations?hl=en&user=nxon5qUAAAAJ).
+
+## Journal articles
+
+::: {#journal}
+:::
+
+## Conference papers
+
+::: {#conference}
+:::
+
+## Preprints
+
+::: {#preprint}
+:::

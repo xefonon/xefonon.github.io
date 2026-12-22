@@ -1,0 +1,18 @@
+```{=html}
+<ul class="pub-list">
+<% for (const item of items) { %>
+  <li <%= metadataAttrs(item) %>>
+    <span class="pub-title"><%= item.title %></span><br>
+    <span class="pub-meta"><%= String(item.authors).replace('Karakonstantis X.', '<strong>Karakonstantis X.</strong>') %></span><br>
+    <span class="pub-meta"><em><%= item.venue %></em>, <%= item.year %></span>
+    <% if (item.award) { %><br><span class="pub-award"><i class="bi bi-award"></i> <%= item.award %></span><% } %>
+    <br><span class="pub-links">
+      <% if (item.doi) { %><a href="https://doi.org/<%= item.doi %>">DOI</a><% } %>
+      <% if (item.arxiv) { %><a href="https://arxiv.org/abs/<%= item.arxiv %>">arXiv</a><% } %>
+      <% if (item.pdf) { %><a href="<%= item.pdf %>">PDF</a><% } %>
+      <% if (item.code) { %><a href="<%= item.code %>">Code</a><% } %>
+    </span>
+  </li>
+<% } %>
+</ul>
+```

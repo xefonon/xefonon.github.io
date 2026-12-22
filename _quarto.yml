@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - terminal/
+
+website:
+  title: "Xenofon Karakonstantis"
+  site-url: https://xefonon.github.io
+  description: "Machine learning and signal processing for audio: speech enhancement on hearing aids, and data-driven sound field reconstruction."
+  open-graph: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - publications.qmd
+      - projects.qmd
+      - music.qmd
+      - cv.qmd
+    right:
+      - icon: github
+        href: https://github.com/xefonon
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/xenofon-karakonstantis/
+        aria-label: LinkedIn
+  page-footer:
+    left: "© 2026 Xenofon Karakonstantis"
+    right:
+      - text: "`>_`"
+        href: terminal/
+        aria-label: "Terminal version of this site"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    smooth-scroll: true

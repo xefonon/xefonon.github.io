@@ -1,0 +1,64 @@
+# One entry per paper. Fields: title, authors, venue, year, type (journal | conference | preprint),
+# and optionally doi, arxiv, pdf, code (repo URL), award. DOIs checked against Crossref, Dec 2026.
+- title: "Room impulse response reconstruction with physics-informed deep learning"
+  authors: "Karakonstantis X., Caviedes-Nozal D., Richard A. & Fernandez-Grande E."
+  venue: "The Journal of the Acoustical Society of America"
+  year: 2024
+  type: journal
+  doi: 10.1121/10.0024750
+  code: https://github.com/xefonon/RIRPINN
+- title: "Physics-informed neural network for volumetric sound field reconstruction of speech signals"
+  authors: "Olivieri M., Karakonstantis X., Pezzoli M., Antonacci F., Sarti A. & Fernandez-Grande E."
+  venue: "EURASIP Journal on Audio, Speech, and Music Processing"
+  year: 2024
+  type: journal
+  doi: 10.1186/s13636-024-00366-2
+- title: "Generative adversarial networks with physical sound field priors"
+  authors: "Karakonstantis X. & Fernandez-Grande E."
+  venue: "The Journal of the Acoustical Society of America"
+  year: 2023
+  type: journal
+  doi: 10.1121/10.0020665
+  code: https://github.com/xefonon/SoundFieldGAN
+- title: "Generative models for sound field reconstruction"
+  authors: "Fernandez-Grande E., Karakonstantis X., Caviedes-Nozal D. & Gerstoft P."
+  venue: "The Journal of the Acoustical Society of America"
+  year: 2023
+  type: journal
+  doi: 10.1121/10.0016896
+  code: https://github.com/xefonon/BandwidthExtensionRIRs
+- title: "Bayesian framework for room impulse response reconstruction using explicit frequency regularisation"
+  authors: "Figueroa-Duran A., Karakonstantis X. & Fernandez-Grande E."
+  venue: "AES Europe 2024"
+  year: 2024
+  type: conference
+- title: "Room impulse response reconstruction using physics-constrained neural networks"
+  authors: "Karakonstantis X. & Fernandez-Grande E."
+  venue: "Forum Acusticum 2023"
+  year: 2023
+  type: conference
+  doi: 10.61782/fa.2023.0804
+  award: "Best Paper and Presentation Award for Young Researchers (European Acoustics Association)"
+- title: "Localising acoustic sources with a spherical graph neural network"
+  authors: "Karakonstantis X. & Fernandez-Grande E."
+  venue: "24th International Congress on Acoustics"
+  year: 2022
+  type: conference
+- title: "Sound field reconstruction in rooms with deep generative models"
+  authors: "Karakonstantis X. & Fernandez-Grande E."
+  venue: "INTER-NOISE 2021"
+  year: 2021
+  type: conference
+  doi: 10.3397/in-2021-1864
+- title: "Reconstruction of room impulse responses over extended domains for navigable sound field reproduction"
+  authors: "Fernandez-Grande E., Caviedes-Nozal C., Hahmann M., Karakonstantis X. & Verburg S."
+  venue: "International Conference on Immersive and 3D Audio (I3DA)"
+  year: 2021
+  type: conference
+  doi: 10.1109/i3da48870.2021.9610846
+- title: "Efficient sound field reconstruction with conditional invertible neural networks"
+  authors: "Karakonstantis X., Fernandez-Grande E. & Gerstoft P."
+  venue: "arXiv preprint"
+  year: 2024
+  type: preprint
+  arxiv: "2404.06928"

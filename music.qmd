@@ -1,0 +1,14 @@
+---
+title: "Music"
+description: "Music I make outside work."
+---
+
+I play guitar and oud. I trained in classical, modern and jazz guitar and in traditional Balkan music, and I've toured as a musician.
+
+## Circassian
+
+<iframe class="music-embed" src="https://open.spotify.com/embed/artist/6plhkDfyB7T7XCVUTLw6x3" title="Circassian on Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+## Melt Mountain
+
+<iframe class="music-embed" src="https://open.spotify.com/embed/artist/4SGgbh9hi64bXTKqZNHn0a" title="Melt Mountain on Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>

@@ -1,0 +1,53 @@
+---
+title: "CV"
+description: "Experience, education and awards."
+---
+
+<!-- No street address or phone number on this page: the repo and site are public. -->
+
+## Experience
+
+**Senior Engineer, Machine Learning** · WS Audiology · Sep 2026–present
+: On-device deep learning for speech enhancement in hearing aids.
+
+**Senior DSP engineer** · Oticon · Mar 2025–Aug 2026
+: Single-channel speech denoising and separation models; real-time streaming pipelines for on-device inference; optimising models for memory, latency and power on embedded hardware.
+
+**Machine learning developer** · Trackman · Sep 2024–Feb 2025
+: DSP in C++ and Python for radar sports tracking; multipath tracking of projectiles with state-space models; quantising and optimising deep-learning models for embedded devices.
+
+**Postdoctoral researcher** · IT University of Copenhagen · May 2024–Sep 2024
+: End-to-end binaural rendering of ambisonics for XR; direction-of-arrival estimation with multiple microphone arrays; C# and C++ for XR headsets.
+
+**PhD researcher** · Technical University of Denmark (DTU) · Dec 2020–Apr 2024
+: Neural generative and physics-informed models for sound field reconstruction; graph neural networks for sound source localisation; room impulse response measurements with a robot-arm microphone array.
+
+**Visiting researcher** · Politecnico di Milano · Aug 2023–Dec 2023
+: Data-driven methods for microphone array processing.
+
+**Student worker, audio research** · GN Audio · Sep 2019–Aug 2020
+: Sensor array processing, higher-order ambisonics and beamforming; moving deep-learning models between TensorFlow, PyTorch and ONNX.
+
+## Education
+
+- **PhD**, Data-Driven Acoustic Holography, Technical University of Denmark, 2024
+- **MSc**, Engineering Acoustics, Technical University of Denmark, 2020
+- **MEng**, Electrical and Computer Engineering, National Technical University of Athens, 2018
+
+## Awards and grants
+
+- Best Paper and Presentation Award for Young Researchers, European Acoustics Association, Forum Acusticum 2023
+- Computational Acoustics Early Career Presenter award, Acoustical Society of America, Acoustics 2023 (Sydney)
+- Otto Mønsted Foundation research stay grant, 2023
+- Danish Sound Cluster grant, "Physics-informed neural networks for sound field reconstruction", 2023
+
+## Teaching and service
+
+- Teaching assistant and lecturer, *Advanced Acoustics* and *Acoustic Signal Processing*, DTU, 2019–2024
+- Supervised MSc projects on spatial audio rendering, noise control and sound source localisation
+- Co-chair, session "Data-driven room acoustics", International Congress on Acoustics 2025 (New Orleans)
+- Reviewer for JASA, EURASIP JASM, IEEE/ACM TASLP, ICASSP and Engineering Applications of Artificial Intelligence
+
+## Languages
+
+English and Greek (native), Danish (professional).
